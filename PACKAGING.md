@@ -90,7 +90,7 @@ README links to this doc from the top and from a short **Uninstall & Docker clea
 | Item | Location |
 |------|----------|
 | **Wordmark** (phosphor green / void, matches UI) | [assets/bronode-wordmark.svg](assets/bronode-wordmark.svg) |
-| **Release workflow** | [`.github/workflows/bronode-gui-release.yml`](../.github/workflows/bronode-gui-release.yml) |
+| **Release workflow** | [`.github/workflows/bronode-gui-release.yml`](.github/workflows/bronode-gui-release.yml) |
 | **How to tag & publish** | [RELEASING.md](RELEASING.md) |
 
 **Tags:** push `bronode/v*` (e.g. `bronode/v1.0.0`) to trigger builds for Windows `.exe`, Linux `.tar.gz`, macOS `.zip` and create a **public GitHub Release** for this repository with those assets plus `INSTALL_AND_UNINSTALL.md`.

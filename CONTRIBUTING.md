@@ -35,7 +35,7 @@ We welcome many different types of contributions including:
 * Release management
 
 Not everything happens through a GitHub pull request. Please come to our
-[Holo Huddles](https://calendly.com/rob-lyon-holo/holo-huddle-edge-node-support) or contact us either on the [Holo Forum](https://forum.holo.host/) or [Edge Node Support Telegram](https://t.me/+8JV9ibBHBDpmOTg0) and let's discuss how we can work together.
+[Holo Huddles](https://forum.holo.host/t/regular-holo-huddle-holo-forge-calls-with-rob/7713) or contact us either on the [Holo Forum](https://forum.holo.host/) or [Edge Node Support Telegram](https://t.me/+8JV9ibBHBDpmOTg0) and let's discuss how we can work together.
 
 ### Come to Holo Huddles
 
